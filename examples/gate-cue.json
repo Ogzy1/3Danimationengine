@@ -1,0 +1,47 @@
+{
+  "hideKaraoke": true,
+  "project": {
+    "id": "gate_cue", "title": "The Service Gate", "fps": 30, "totalDurationSeconds": 5, "renderStyle": "faceted",
+    "environment": {
+      "theme": "workshop_lab", "biome": "workshop_lab", "setting": "interior", "timeOfDay": "day",
+      "groundColor": "#526866", "wallColor": "#80948D", "skyColor": "#B4C6BD", "fogNear": 15, "fogFar": 50,
+      "lighting": {"ambientColor": "#C9D6D4", "ambientIntensity": 0.9, "sunPosition": [-4, 8, 6], "sunColor": "#FFF0CF", "sunIntensity": 1.2}
+    },
+    "characters": [{
+      "id": "kit", "name": "Kit", "archetype": "stikman_hybrid", "headwear": "beanie", "outfit": "overalls",
+      "colors": {"skin": "#D39A77", "shirt": "#C45229", "pants": "#253B43", "hat": "#924221", "vest": "#17645F"},
+      "initialPosition": [0.78, 0, -0.65], "initialRotationY": -0.64
+    }],
+    "scenes": [{
+      "id": "open_gate", "title": "The Service Gate", "startTime": 0, "endTime": 5,
+      "visualAction": "Kit approaches the pedestal, presses the red switch, then looks up as the yellow barrier lifts.",
+      "environment": {"setting": "interior", "biome": "workshop_lab", "features": {"hasCounter": false, "hasWindows": false}},
+      "camera": {"shotType": "LOCKED", "startTime": 0, "endTime": 5, "startPos": [-2.45, 1.40, 4.03], "endPos": [-2.45, 1.40, 4.03], "lookAtTarget": [-0.18, 1.02, 0.06], "fovStart": 43, "fovEnd": 43, "shakeIntensity": 0},
+      "setPieces": [{
+        "id": "lift_gate", "kind": "service_barrier", "position": [-0.62, 0, -0.59],
+        "primitives": [
+          {"shape": "box", "position": [-0.39, 0.96, 0], "scale": [0.10, 1.92, 0.15], "color": "#224D50"},
+          {"shape": "box", "position": [0.39, 0.96, 0], "scale": [0.10, 1.92, 0.15], "color": "#224D50"},
+          {"shape": "box", "position": [0, 1.88, 0], "scale": [0.91, 0.16, 0.20], "color": "#2A5356"},
+          {"shape": "box", "position": [0, 0.60, 0.03], "scale": [0.85, 0.30, 0.10], "color": "#F4BA48", "motion": {"startFraction": 0.50, "endFraction": 0.74, "offset": [0, 1.02, 0]}},
+          {"shape": "box", "position": [0, 0.57, 0.09], "scale": [0.75, 0.045, 0.035], "color": "#452E21", "motion": {"startFraction": 0.50, "endFraction": 0.74, "offset": [0, 1.02, 0]}}
+        ]
+      }, {
+        "id": "pedestal", "kind": "control_pedestal", "position": [-0.50, 0, 0.33],
+        "primitives": [
+          {"shape": "box", "position": [0, 0.05, 0], "scale": [0.33, 0.10, 0.32], "color": "#253F40"},
+          {"shape": "box", "position": [0, 0.55, 0], "scale": [0.12, 1.02, 0.15], "color": "#69A39B"},
+          {"shape": "box", "position": [0, 1.14, 0], "scale": [0.21, 0.23, 0.23], "color": "#2B474B"},
+          {"shape": "cylinder", "position": [0.112, 1.16, 0], "rotation": [0, 0, 1.5708], "scale": [0.17, 0.045, 0.17], "color": "#E8BD64"},
+          {"shape": "sphere", "position": [0.14, 1.16, 0], "scale": [0.12, 0.14, 0.14], "color": "#E23C27"}
+        ]
+      }],
+      "actorEvents": [
+        {"actorId": "kit", "action": "approach", "startTime": 0, "endTime": 1.9, "targetPos": [0.05, 0, 0.33]},
+        {"actorId": "kit", "action": "press", "startTime": 1.9, "endTime": 3.2, "lookAtPos": [-0.285, 1.16, 0.33], "emotion": "cautious"},
+        {"actorId": "kit", "action": "react_surprise", "startTime": 3.2, "endTime": 4.45, "lookAtPos": [-0.58, 1.63, -0.53], "emotion": "shocked"},
+        {"actorId": "kit", "action": "watch", "startTime": 4.45, "endTime": 5, "lookAtPos": [-0.58, 1.63, -0.53], "emotion": "curious"}
+      ]
+    }]
+  }
+}

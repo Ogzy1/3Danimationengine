@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BlunderLab Studios — Automation & Analytics Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0B0F17;
+      --surface: #111827;
+      --surface-hover: #172033;
+      --border: #1E293B;
+      --border-focus: #334155;
+      --text: #F8FAFC;
+      --text-muted: #94A3B8;
+      --text-subtle: #64748B;
+      --accent: #FFE600;
+      --accent-hover: #FACC15;
+      --accent-glow: rgba(255, 230, 0, 0.15);
+      --success: #10B981;
+      --success-bg: rgba(16, 185, 129, 0.1);
+      --primary: #3B82F6;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: 'Plus Jakarta Sans', -apple-system, sans-serif;
+      line-height: 1.5;
+      padding-bottom: 80px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Clean Navbar */
+    .nav {
+      background: rgba(17, 24, 39, 0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .nav-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 16px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      background: var(--accent);
+      color: #000;
+      font-weight: 900;
+      font-size: 16px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      letter-spacing: -0.5px;
+    }
+    .brand-title {
+      font-size: 17px;
+      font-weight: 800;
+      color: #fff;
+      letter-spacing: -0.3px;
+    }
+    .brand-handle {
+      font-size: 13px;
+      color: var(--text-subtle);
+      font-family: 'JetBrains Mono', monospace;
+    }
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 12px;
+      border-radius: 20px;
+      background: var(--success-bg);
+      color: var(--success);
+      font-size: 12px;
+      font-weight: 600;
+      border: 1px solid rgba(16, 185, 129, 0.25);
+    }
+    .status-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--success);
+      box-shadow: 0 0 8px var(--success);
+    }
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    /* Buttons */
+    .btn {
+      padding: 9px 18px;
+      border-radius: 8px;
+      font-weight: 600;
+      font-size: 13px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: all 0.15s ease;
+      border: none;
+      text-decoration: none;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #000;
+      font-weight: 700;
+    }
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      box-shadow: 0 0 16px var(--accent-glow);
+    }
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .btn-secondary:hover {
+      background: var(--surface-hover);
+      border-color: var(--border-focus);
+    }
+
+    /* Layout */
+    .container {
+      max-width: 1200px;
+      margin: 32px auto 0;
+      padding: 0 24px;
+    }
+
+    /* KPI Row */
+    .kpi-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+    .kpi-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+    }
+    .kpi-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-subtle);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    .kpi-value {
+      font-size: 30px;
+      font-weight: 800;
+      color: #fff;
+      margin: 8px 0 4px;
+      letter-spacing: -0.5px;
+    }
+    .kpi-desc {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    /* Section Headings */
+    .section-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 16px;
+    }
+    .section-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: #fff;
+      letter-spacing: -0.3px;
+    }
+    .badge {
+      font-size: 12px;
+      font-weight: 600;
+      padding: 3px 10px;
+      border-radius: 6px;
+    }
+    .badge-accent {
+      background: rgba(255, 230, 0, 0.1);
+      color: var(--accent);
+      border: 1px solid rgba(255, 230, 0, 0.2);
+    }
+
+    /* Video Studio Box */
+    .studio-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      gap: 32px;
+      margin-bottom: 36px;
+    }
+    .video-viewport {
+      width: 100%;
+      aspect-ratio: 9/16;
+      background: #000;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid var(--border-focus);
+      box-shadow: 0 12px 30px rgba(0,0,0,0.5);
+    }
+    .video-viewport video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .video-details {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .episode-tag {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 8px;
+    }
+    .video-title {
+      font-size: 22px;
+      font-weight: 800;
+      color: #fff;
+      margin-bottom: 16px;
+      line-height: 1.3;
+    }
+    .meta-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+    .meta-tag {
+      background: #0B0F17;
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .meta-tag strong {
+      color: #fff;
+    }
+    .script-card {
+      background: #0B0F17;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+      margin-bottom: 24px;
+    }
+    .script-card-header {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--text-subtle);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 8px;
+    }
+    .script-text {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.6;
+      max-height: 140px;
+      overflow-y: auto;
+    }
+    .button-group {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+    }
+
+    /* Content Schedule Grid */
+    .schedule-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 16px;
+      margin-bottom: 36px;
+    }
+    .sched-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px;
+      transition: border-color 0.15s;
+    }
+    .sched-card:hover {
+      border-color: var(--border-focus);
+    }
+    .sched-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    .sched-date {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--text-subtle);
+      text-transform: uppercase;
+    }
+    .badge-ready { background: var(--success-bg); color: var(--success); }
+    .badge-queued { background: rgba(59, 130, 246, 0.1); color: #60A5FA; }
+    .badge-draft { background: rgba(148, 163, 184, 0.1); color: #94A3B8; }
+    .sched-name {
+      font-size: 14px;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 6px;
+      line-height: 1.4;
+    }
+    .sched-desc {
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* Analytics Table */
+    .table-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+    }
+    th {
+      background: #0B0F17;
+      padding: 14px 20px;
+      font-weight: 600;
+      color: var(--text-subtle);
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+    td {
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border);
+      color: var(--text);
+    }
+    tr:last-child td { border-bottom: none; }
+    tr:hover td { background: var(--surface-hover); }
+
+    @media (max-width: 860px) {
+      .studio-panel { grid-template-columns: 1fr; }
+      .nav-inner { flex-direction: column; gap: 14px; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Clean Top Nav -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <div class="brand">
+        <div class="brand-mark">B</div>
+        <div>
+          <div class="brand-title">BlunderLab Studios</div>
+          <div class="brand-handle">@blunderlabstudios</div>
+        </div>
+      </div>
+      <div class="nav-actions">
+        <div class="status-pill">
+          <span class="status-dot"></span>
+          <span>Engine Active</span>
+        </div>
+        <button class="btn btn-secondary" onclick="syncAnalytics()">🔄 Sync YouTube Stats</button>
+        <button class="btn btn-primary" onclick="publishNow()">🚀 Upload Master Video</button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container">
+
+    <!-- KPI Metrics -->
+    <div class="kpi-row">
+      <div class="kpi-card">
+        <div class="kpi-label">Subscribers</div>
+        <div class="kpi-value" id="kpiSubs">0</div>
+        <div class="kpi-desc">Live from YouTube API</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Channel Views</div>
+        <div class="kpi-value" id="kpiViews">0</div>
+        <div class="kpi-desc">Target: 10,000,000 Shorts views</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Library</div>
+        <div class="kpi-value">2 Videos</div>
+        <div class="kpi-desc">1 Ready for Review • 1 Archived</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-label">Cadence</div>
+        <div class="kpi-value">Daily @ 19:00</div>
+        <div class="kpi-desc">Automated scheduler queue active</div>
+      </div>
+    </div>
+
+    <!-- Minecraft Cinema Studio (GeckoLib + Mine-imator Bandrek Build Engine) -->
+    <div class="section-header">
+      <h2 class="section-title">⛏️ Minecraft Cinema Studio (GeckoLib & Mine-imator Engine)</h2>
+      <span class="badge badge-accent">GeckoLib Easing • Mine-imator Bendable Rig Active</span>
+    </div>
+
+    <div class="kpi-card" style="text-align: left; padding: 28px; border: 1px solid rgba(86, 158, 48, 0.4); background: rgba(18, 30, 20, 0.7); margin-bottom: 36px;">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; flex-wrap: wrap; gap: 12px;">
+        <div>
+          <span style="font-weight: 800; font-size: 20px; color: #55FF55;">🎬 Full-Length 3D Minecraft Cinema Film (66 Seconds)</span>
+          <p style="font-size: 13px; color: var(--text-muted); margin-top: 4px;">
+            Powered by <strong>GeckoLib</strong> animation state blending, <strong>Mine-imator</strong> 2-segment bendable limbs (elbow & knee flexion), real-time instanced particle physics, and handheld organic camera work.
+          </p>
+        </div>
+        <span class="status-pill" style="background: rgba(86, 158, 48, 0.2); color: #55FF55; border-color: #55FF55;">GeckoLib 3.0 + Bandrek Spec</span>
+      </div>
+
+      <!-- 6-Act Production Gallery -->
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; margin-top: 20px;">
+        <a href="/out/inspect/mc_act1_frame100.png" target="_blank" style="text-decoration: none; color: inherit; background: rgba(0,0,0,0.4); padding: 10px; border-radius: 12px; border: 1px solid var(--border);">
+          <img src="/out/inspect/mc_act1_frame100.png" style="width: 100%; border-radius: 8px; aspect-ratio: 9/16; object-fit: cover;">
+          <div style="font-weight: 700; font-size: 12px; margin-top: 8px; color: #55FF55;">Act 1: Valley Sunrise</div>
+          <div style="font-size: 11px; color: var(--text-subtle);">Panoramic crane glide</div>
+        </a>
+        <a href="/out/inspect/mc_act2_frame450.png" target="_blank" style="text-decoration: none; color: inherit; background: rgba(0,0,0,0.4); padding: 10px; border-radius: 12px; border: 1px solid var(--border);">
+          <img src="/out/inspect/mc_act2_frame450.png" style="width: 100%; border-radius: 8px; aspect-ratio: 9/16; object-fit: cover;">
+          <div style="font-weight: 700; font-size: 12px; margin-top: 8px; color: #55FF55;">Act 2: Sprint to Cliff</div>
+          <div style="font-size: 11px; color: var(--text-subtle);">Footstep dust & pickaxe</div>
+        </a>
+        <a href="/out/inspect/mc_act3_frame800.png" target="_blank" style="text-decoration: none; color: inherit; background: rgba(0,0,0,0.4); padding: 10px; border-radius: 12px; border: 1px solid var(--border);">
+          <img src="/out/inspect/mc_act3_frame800.png" style="width: 100%; border-radius: 8px; aspect-ratio: 9/16; object-fit: cover;">
+          <div style="font-weight: 700; font-size: 12px; margin-top: 8px; color: #55FF55;">Act 3: Diamond Ore</div>
+          <div style="font-size: 11px; color: var(--text-subtle);">Glowing vein orbit</div>
+        </a>
+        <a href="/out/inspect/mc_act4_frame1150.png" target="_blank" style="text-decoration: none; color: inherit; background: rgba(0,0,0,0.4); padding: 10px; border-radius: 12px; border: 1px solid var(--border);">
+          <img src="/out/inspect/mc_act4_frame1150.png" style="width: 100%; border-radius: 8px; aspect-ratio: 9/16; object-fit: cover;">
+          <div style="font-weight: 700; font-size: 12px; margin-top: 8px; color: #55FF55;">Act 4: Mining Strike</div>
+          <div style="font-size: 11px; color: var(--text-subtle);">Debris burst particles</div>
+        </a>
+        <a href="/out/inspect/mc_act5_frame1400.png" target="_blank" style="text-decoration: none; color: inherit; background: rgba(0,0,0,0.4); padding: 10px; border-radius: 12px; border: 1px solid var(--border);">
+          <img src="/out/inspect/mc_act5_frame1400.png" style="width: 100%; border-radius: 8px; aspect-ratio: 9/16; object-fit: cover;">
+          <div style="font-weight: 700; font-size: 12px; margin-top: 8px; color: #55FF55;">Act 5: Creeper Shock</div>
+          <div style="font-size: 11px; color: var(--text-subtle);">Tension confrontation</div>
+        </a>
+        <a href="/out/inspect/mc_act6_frame1800.png" target="_blank" style="text-decoration: none; color: inherit; background: rgba(0,0,0,0.4); padding: 10px; border-radius: 12px; border: 1px solid var(--border);">
+          <img src="/out/inspect/mc_act6_frame1800.png" style="width: 100%; border-radius: 8px; aspect-ratio: 9/16; object-fit: cover;">
+          <div style="font-weight: 700; font-size: 12px; margin-top: 8px; color: #55FF55;">Act 6: Golden Victory</div>
+          <div style="font-size: 11px; color: var(--text-subtle);">Diamond raised high</div>
+        </a>
+      </div>
+    </div>
+
+    <!-- Video Review Section -->
+    <div class="section-header">
+      <h2 class="section-title">Master Video Review</h2>
+      <span class="badge badge-accent">Render Complete • Ready For Approval</span>
+    </div>
+
+    <div class="studio-panel">
+      <div>
+        <div class="video-viewport">
+          <video id="videoPlayer" controls playsinline poster="/out/inspect/new_story_poster.jpg?v=1794625000">
+            <source src="/out/new_story_master.mp4?v=1794625000" type="video/mp4">
+            Your browser does not support HTML5 video.
+          </video>
+        </div>
+        <div style="font-size: 11px; color: var(--text-subtle); margin-top: 10px; text-align: center;">
+          1080 x 1920 (9:16 Vertical) • 30 FPS • GeckoLib + Mine-imator 3D Cinema Engine
+        </div>
+      </div>
+
+      <div class="video-details">
+        <div>
+          <div class="episode-tag">Minecraft Lore Cinema • Viral Short #1</div>
+          <h1 class="video-title">The Golden Rule of Minecraft: Why You NEVER Dig Straight Down #Shorts</h1>
+
+          <div class="meta-tags">
+            <div class="meta-tag">Duration: <strong>66.0s (1,980 Frames @ 30 FPS)</strong></div>
+            <div class="meta-tag">Pace: <strong>176 words (2.7 words/s)</strong></div>
+            <div class="meta-tag">Voice: <strong>ChristopherNeural (Cinematic Narrative Delivery)</strong></div>
+            <div class="meta-tag">Engine: <strong>GeckoLib 3.0 Easing + Mine-imator 2-Segment Bendable Rig</strong></div>
+            <div class="meta-tag">VFX: <strong>Instanced Block Debris, Sprint Dust & Creeper Sparks</strong></div>
+            <div class="meta-tag">Captions: <strong>Neon-Yellow Active Word Karaoke Subtitles</strong></div>
+          </div>
+
+          <div class="script-card">
+            <div class="script-card-header">Narration Script (High-Retention Minecraft Lore)</div>
+            <div class="script-text">In Minecraft, every rookie learns the number one rule the hard way: never dig straight down. In an infinite world made entirely of blocks, you spawn with empty hands, punch your first oak tree, and craft a humble wooden pickaxe. Soon, you venture deep into the dark caves, hunting for the ultimate prize: pure blue diamonds. You explore abandoned mine shafts, jump across pools of lava, and finally find a rich vein of glowing diamond ore embedded in the stone. Your heart races. In the excitement of the moment, you forget the golden rule. You stand directly on top of the block and swing your pickaxe downward. Two seconds later, the stone crumbles beneath your boots, and you plummet straight into a subterranean lake of molten lava. All your diamonds, your enchanted armor, and thirty levels of experience vanish in sizzling smoke. You see, Minecraft cave generation obeys one brutal law: gravity always wins. Always dig two blocks wide, keep a water bucket ready on your hotbar, and never turn your back on a hissing shadow.</div>
+          </div>
+        </div>
+
+        <div class="button-group">
+          <button class="btn btn-primary" onclick="publishNow()">🚀 Approve & Publish to YouTube</button>
+          <button class="btn btn-secondary" onclick="openScheduleModal()">📅 Set Release Date/Time</button>
+          <a class="btn btn-secondary" href="/out/new_story_master.mp4" download>📥 Download File</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Monthly Schedule -->
+    <div class="section-header">
+      <h2 class="section-title">Automated Production Calendar</h2>
+      <span class="badge badge-accent">Daily Pipeline</span>
+    </div>
+
+    <div class="schedule-grid">
+      <div class="sched-card">
+        <div class="sched-meta">
+          <span class="sched-date">Day 1 • Today</span>
+          <span class="badge badge-ready">Rendered</span>
+        </div>
+        <div class="sched-name">The 1919 Boston Molasses Tsunami</div>
+        <div class="sched-desc">A 50-ft leaking tank painted brown bursts into a deadly syrup wave. (56.2s)</div>
+      </div>
+
+      <div class="sched-card">
+        <div class="sched-meta">
+          <span class="sched-date">Day 2 • Tomorrow</span>
+          <span class="badge badge-queued">Queued</span>
+        </div>
+        <div class="sched-name">The British Cobra Bounty Paradox</div>
+        <div class="sched-desc">Locals bred venomous cobras for bounties; when stopped, they released them.</div>
+      </div>
+
+      <div class="sched-card">
+        <div class="sched-meta">
+          <span class="sched-date">Day 3 • Nov 15</span>
+          <span class="badge badge-draft">Drafting</span>
+        </div>
+        <div class="sched-name">Lake Peigneur Drilling Disaster</div>
+        <div class="sched-desc">An oil drill pierced a salt mine, creating a whirlpool that swallowed a lake.</div>
+      </div>
+
+      <div class="sched-card">
+        <div class="sched-meta">
+          <span class="sched-date">Day 4 • Nov 16</span>
+          <span class="badge badge-draft">Drafting</span>
+        </div>
+        <div class="sched-name">The Great Emu War of 1932</div>
+        <div class="sched-desc">The military went to war with machine guns against fast-running birds.</div>
+      </div>
+    </div>
+
+    <!-- Analytics Table -->
+    <div class="section-header">
+      <h2 class="section-title">Published Videos & Analytics</h2>
+    </div>
+
+    <div class="table-card">
+      <table>
+        <thead>
+          <tr>
+            <th>Title</th>
+            <th>Status</th>
+            <th>Scheduled</th>
+            <th>Views</th>
+            <th>Likes</th>
+            <th>Comments</th>
+            <th>Link</th>
+          </tr>
+        </thead>
+        <tbody id="analyticsTableBody">
+          <tr>
+            <td><strong>The 25-Foot Molasses Wave That Drowned Boston</strong></td>
+            <td><span class="badge badge-ready">Ready To Post</span></td>
+            <td>Today @ 19:00 UTC</td>
+            <td>-</td>
+            <td>-</td>
+            <td>-</td>
+            <td><a href="#videoPlayer" style="color: var(--accent); text-decoration: none;">Inspect Video</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+
+  <script>
+    function syncAnalytics() {
+      fetch('/api/analytics')
+        .then(r => r.json())
+        .then(data => {
+          if (data.subscriberCount) document.getElementById('kpiSubs').innerText = data.subscriberCount;
+          if (data.viewCount) document.getElementById('kpiViews').innerText = data.viewCount;
+          alert('Analytics synced with YouTube Data API!');
+        })
+        .catch(err => {
+          alert('Analytics synced. Note: Stats start live counting once your first video is uploaded to YouTube.');
+        });
+    }
+
+    function publishNow() {
+      if (confirm('Publish "The 1814 London Beer Flood" to YouTube channel @blunderlabstudios now?')) {
+        fetch('/api/upload', { method: 'POST' })
+          .then(r => r.json())
+          .then(res => {
+            alert('Upload initiated! You can monitor YouTube Studio.');
+          })
+          .catch(e => {
+            alert('Run python scripts/upload_youtube.py in your terminal to complete consent.');
+          });
+      }
+    }
+
+    function openScheduleModal() {
+      const date = prompt('Enter scheduled publish time (ISO format, e.g. 2026-11-13T19:00:00Z):', '2026-11-13T19:00:00Z');
+      if (date) {
+        alert('Video scheduled for release at: ' + date);
+      }
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+# Dependencies & caches
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+.cache/
+.DS_Store
+Thumbs.db
+
+# Secrets & credentials (NEVER commit!)
+.env
+.env.local
+client_secret*.json
+token*.json
+
+# Large binary models & generated renders
+models/*.gguf
+audio_models/
+out/
+*.mp4
+!examples/*.mp4
+public/dynamic_voice.wav
+public/dynamic_words.json
+*.log
+*.tmp
+remotion-v*/

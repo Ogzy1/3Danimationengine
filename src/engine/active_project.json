@@ -1,0 +1,4117 @@
+{
+  "id": "carter_s_daily_tech_content_journey",
+  "title": "CarterPCs 7671870350040386847 #Shorts",
+  "fps": 30,
+  "totalDurationSeconds": 41.728,
+  "environment": {
+    "theme": "workshop_lab",
+    "biome": "workshop_lab",
+    "setting": "interior",
+    "timeOfDay": "day",
+    "weather": "none",
+    "skyColor": "#5D5562",
+    "horizonColor": "#5D5562",
+    "fogNear": 22.0,
+    "fogFar": 85.0,
+    "groundColor": "#A35A3F",
+    "wallColor": "#5D5562",
+    "lighting": {
+      "ambientColor": "#94A3B8",
+      "ambientIntensity": 0.85,
+      "sunPosition": [
+        10,
+        18,
+        12
+      ],
+      "sunColor": "#FFF4DC",
+      "sunIntensity": 1.08
+    },
+    "setPieces": [],
+    "worldSigns": []
+  },
+  "characters": [
+    {
+      "id": "carter",
+      "name": "CarterPCs",
+      "archetype": "stikman_hybrid",
+      "headwear": "none",
+      "outfit": "teal_henley",
+      "heldProp": "none",
+      "colors": {
+        "skin": "#C68B59",
+        "shirt": "#18181B",
+        "pants": "#1E293B",
+        "hair": "#1C1917",
+        "vest": "#18181B",
+        "hat": "#18181B",
+        "faceTexture": "carter_face.png"
+      },
+      "initialPosition": [
+        0.0,
+        0.0,
+        0.4
+      ],
+      "scale": 1.0,
+      "role": "Host"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene_1",
+      "title": "Beat 1",
+      "startTime": 0.0,
+      "endTime": 11.38,
+      "narrationLine": "Well, it's about that time again. Welcome back to the channel. My name is Carter, PCSmith. I'm 21, and I've been posting four tech videos a day for the past 2 ,372 days straight. But that was never the plan. Six years",
+      "spokenLine": "Well, it's about that time again. Welcome back to the channel. My name is Carter, PCSmith. I'm 21, and I've been posting four tech videos a day for the past 2 ,372 days straight. But that was never the plan. Six years",
+      "speakerId": "carter",
+      "visualAction": "1:1 CarterPCs studio shot: Well, it's about that time again. Welcome back to the channel. My name is Carter",
+      "heroProps": [],
+      "theme": "workshop_lab",
+      "biome": "workshop_lab",
+      "timeOfDay": "day",
+      "weather": "none",
+      "environment": {
+        "setting": "interior",
+        "biome": "workshop_lab",
+        "timeOfDay": "day",
+        "weather": "none",
+        "theme": "workshop_lab",
+        "skyColor": "#656369",
+        "horizonColor": "#656369",
+        "groundColor": "#191D1D",
+        "wallColor": "#656369"
+      },
+      "setPieces": [
+        {
+          "id": "carter_studio_1",
+          "kind": "workshop_lab",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "color": "#656369",
+          "accentColor": "#A855F7",
+          "state": "intact",
+          "primitives": [
+            {
+              "shape": "box",
+              "position": [
+                0,
+                2.2,
+                -1.6
+              ],
+              "scale": [
+                6.5,
+                4.4,
+                0.2
+              ],
+              "color": "#656369",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "box",
+              "position": [
+                0,
+                1.32,
+                -0.18
+              ],
+              "scale": [
+                0.56,
+                0.72,
+                0.16
+              ],
+              "color": "#E5E0D5",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "box",
+              "position": [
+                0,
+                1.72,
+                -0.16
+              ],
+              "scale": [
+                0.36,
+                0.22,
+                0.14
+              ],
+              "color": "#D6CFC2",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.72,
+                1.95,
+                -1.45
+              ],
+              "rotation": [
+                1.57,
+                0,
+                0
+              ],
+              "scale": [
+                0.36,
+                0.06,
+                0.36
+              ],
+              "color": "#E2E8F0",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.36,
+                2.22,
+                -1.45
+              ],
+              "rotation": [
+                1.57,
+                0,
+                0
+              ],
+              "scale": [
+                0.36,
+                0.06,
+                0.36
+              ],
+              "color": "#CBD5E1",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.72,
+                2.48,
+                -1.45
+              ],
+              "rotation": [
+                1.57,
+                0,
+                0
+              ],
+              "scale": [
+                0.36,
+                0.06,
+                0.36
+              ],
+              "color": "#F1F5F9",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "box",
+              "position": [
+                0.85,
+                2.15,
+                -1.45
+              ],
+              "scale": [
+                0.55,
+                0.72,
+                0.05
+              ],
+              "color": "#1E293B",
+              "materialStyle": "wood",
+              "animate": "none"
+            },
+            {
+              "shape": "box",
+              "position": [
+                0.85,
+                2.15,
+                -1.41
+              ],
+              "scale": [
+                0.46,
+                0.62,
+                0.03
+              ],
+              "color": "#F97316",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.42,
+                0.92,
+                0.88
+              ],
+              "rotation": [
+                0.35,
+                0,
+                -0.55
+              ],
+              "scale": [
+                0.04,
+                0.65,
+                0.04
+              ],
+              "color": "#18181B",
+              "materialStyle": "steel",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.2,
+                1.18,
+                0.94
+              ],
+              "rotation": [
+                0.4,
+                0,
+                -0.65
+              ],
+              "scale": [
+                0.11,
+                0.28,
+                0.11
+              ],
+              "color": "#27272A",
+              "materialStyle": "steel",
+              "animate": "none"
+            },
+            {
+              "shape": "sphere",
+              "position": [
+                -0.11,
+                1.28,
+                0.96
+              ],
+              "scale": [
+                0.11,
+                0.11,
+                0.11
+              ],
+              "color": "#09090B",
+              "materialStyle": "stone",
+              "animate": "none"
+            }
+          ]
+        }
+      ],
+      "worldSigns": [],
+      "sceneEffects": [],
+      "transition": {
+        "type": "cut",
+        "durationSeconds": 0.1
+      },
+      "camera": {
+        "startTime": 0.0,
+        "endTime": 11.38,
+        "shotType": "CLOSE_REACTION",
+        "startPos": [
+          -0.18,
+          1.54,
+          2.25
+        ],
+        "endPos": [
+          0.054,
+          1.54,
+          2.05
+        ],
+        "lookAtTarget": [
+          0,
+          1.44,
+          0.4
+        ],
+        "fovStart": 40.0,
+        "fovEnd": 39.0,
+        "dutchTilt": 0.0,
+        "shakeIntensity": 0.01,
+        "ease": "snap_settle"
+      },
+      "actorEvents": [
+        {
+          "actorId": "carter",
+          "action": "point",
+          "actionDetail": "Speaking verbatim line (point)",
+          "startTime": 0.0,
+          "endTime": 11.38,
+          "startPos": [
+            0,
+            0,
+            0.4
+          ],
+          "targetPos": [
+            0.0,
+            0.0,
+            0.4
+          ],
+          "equippedItem": "none",
+          "emotion": "excited",
+          "actionBeats": [
+            {
+              "start": 0.0,
+              "end": 0.037,
+              "action": "talk",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "confident"
+            },
+            {
+              "start": 0.037,
+              "end": 0.074,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.074,
+              "end": 0.111,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "excited"
+            },
+            {
+              "start": 0.111,
+              "end": 0.148,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.148,
+              "end": 0.185,
+              "action": "inspect_standing",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "excited"
+            },
+            {
+              "start": 0.185,
+              "end": 0.222,
+              "action": "inspect_standing",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "confident"
+            },
+            {
+              "start": 0.222,
+              "end": 0.259,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "excited"
+            },
+            {
+              "start": 0.259,
+              "end": 0.296,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.296,
+              "end": 0.333,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.333,
+              "end": 0.37,
+              "action": "inspect_standing",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "excited"
+            },
+            {
+              "start": 0.37,
+              "end": 0.407,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "excited"
+            },
+            {
+              "start": 0.407,
+              "end": 0.444,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "excited"
+            },
+            {
+              "start": 0.444,
+              "end": 0.481,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.481,
+              "end": 0.519,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.519,
+              "end": 0.556,
+              "action": "inspect_standing",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "excited"
+            },
+            {
+              "start": 0.556,
+              "end": 0.593,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.593,
+              "end": 0.63,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "excited"
+            },
+            {
+              "start": 0.63,
+              "end": 0.667,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "excited"
+            },
+            {
+              "start": 0.667,
+              "end": 0.704,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "excited"
+            },
+            {
+              "start": 0.704,
+              "end": 0.741,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "excited"
+            },
+            {
+              "start": 0.741,
+              "end": 0.778,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "excited"
+            },
+            {
+              "start": 0.778,
+              "end": 0.815,
+              "action": "talk",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "confident"
+            },
+            {
+              "start": 0.815,
+              "end": 0.852,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.852,
+              "end": 0.889,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.889,
+              "end": 0.926,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.926,
+              "end": 0.963,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "excited"
+            },
+            {
+              "start": 0.963,
+              "end": 1.0,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            }
+          ]
+        }
+      ],
+      "soundDesign": {
+        "foleySfx": "",
+        "musicMood": "curious_mystery"
+      }
+    },
+    {
+      "id": "scene_2",
+      "title": "Beat 2",
+      "startTime": 11.38,
+      "endTime": 14.902,
+      "narrationLine": "ago, I just wanted to tell someone about the new PC I built.",
+      "spokenLine": "ago, I just wanted to tell someone about the new PC I built.",
+      "speakerId": "carter",
+      "visualAction": "1:1 CarterPCs studio shot: ago, I just wanted to tell someone about the new PC I built.",
+      "heroProps": [],
+      "theme": "workshop_lab",
+      "biome": "workshop_lab",
+      "timeOfDay": "day",
+      "weather": "none",
+      "environment": {
+        "setting": "interior",
+        "biome": "workshop_lab",
+        "timeOfDay": "day",
+        "weather": "none",
+        "theme": "workshop_lab",
+        "skyColor": "#AA9FA2",
+        "horizonColor": "#AA9FA2",
+        "groundColor": "#957E73",
+        "wallColor": "#AA9FA2"
+      },
+      "setPieces": [
+        {
+          "id": "carter_studio_2",
+          "kind": "workshop_lab",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "color": "#AA9FA2",
+          "accentColor": "#A855F7",
+          "state": "intact",
+          "primitives": [
+            {
+              "shape": "box",
+              "position": [
+                0,
+                2.2,
+                -1.6
+              ],
+              "scale": [
+                6.5,
+                4.4,
+                0.2
+              ],
+              "color": "#AA9FA2",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "box",
+              "position": [
+                0,
+                1.32,
+                -0.18
+              ],
+              "scale": [
+                0.56,
+                0.72,
+                0.16
+              ],
+              "color": "#E5E0D5",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "box",
+              "position": [
+                0,
+                1.72,
+                -0.16
+              ],
+              "scale": [
+                0.36,
+                0.22,
+                0.14
+              ],
+              "color": "#D6CFC2",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.72,
+                1.95,
+                -1.45
+              ],
+              "rotation": [
+                1.57,
+                0,
+                0
+              ],
+              "scale": [
+                0.36,
+                0.06,
+                0.36
+              ],
+              "color": "#E2E8F0",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.36,
+                2.22,
+                -1.45
+              ],
+              "rotation": [
+                1.57,
+                0,
+                0
+              ],
+              "scale": [
+                0.36,
+                0.06,
+                0.36
+              ],
+              "color": "#CBD5E1",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.72,
+                2.48,
+                -1.45
+              ],
+              "rotation": [
+                1.57,
+                0,
+                0
+              ],
+              "scale": [
+                0.36,
+                0.06,
+                0.36
+              ],
+              "color": "#F1F5F9",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "box",
+              "position": [
+                0.85,
+                2.15,
+                -1.45
+              ],
+              "scale": [
+                0.55,
+                0.72,
+                0.05
+              ],
+              "color": "#1E293B",
+              "materialStyle": "wood",
+              "animate": "none"
+            },
+            {
+              "shape": "box",
+              "position": [
+                0.85,
+                2.15,
+                -1.41
+              ],
+              "scale": [
+                0.46,
+                0.62,
+                0.03
+              ],
+              "color": "#F97316",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.42,
+                0.92,
+                0.88
+              ],
+              "rotation": [
+                0.35,
+                0,
+                -0.55
+              ],
+              "scale": [
+                0.04,
+                0.65,
+                0.04
+              ],
+              "color": "#18181B",
+              "materialStyle": "steel",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.2,
+                1.18,
+                0.94
+              ],
+              "rotation": [
+                0.4,
+                0,
+                -0.65
+              ],
+              "scale": [
+                0.11,
+                0.28,
+                0.11
+              ],
+              "color": "#27272A",
+              "materialStyle": "steel",
+              "animate": "none"
+            },
+            {
+              "shape": "sphere",
+              "position": [
+                -0.11,
+                1.28,
+                0.96
+              ],
+              "scale": [
+                0.11,
+                0.11,
+                0.11
+              ],
+              "color": "#09090B",
+              "materialStyle": "stone",
+              "animate": "none"
+            }
+          ]
+        }
+      ],
+      "worldSigns": [],
+      "sceneEffects": [],
+      "transition": {
+        "type": "cut",
+        "durationSeconds": 0.1
+      },
+      "camera": {
+        "startTime": 11.38,
+        "endTime": 14.902,
+        "shotType": "CLOSE_REACTION",
+        "startPos": [
+          0.18,
+          1.54,
+          2.25
+        ],
+        "endPos": [
+          -0.054,
+          1.54,
+          2.05
+        ],
+        "lookAtTarget": [
+          0,
+          1.44,
+          0.4
+        ],
+        "fovStart": 40.0,
+        "fovEnd": 39.0,
+        "dutchTilt": 0.0,
+        "shakeIntensity": 0.01,
+        "ease": "snap_settle"
+      },
+      "actorEvents": [
+        {
+          "actorId": "carter",
+          "action": "react_surprise",
+          "actionDetail": "Speaking verbatim line (react_surprise)",
+          "startTime": 11.38,
+          "endTime": 14.902,
+          "startPos": [
+            0,
+            0,
+            0.4
+          ],
+          "targetPos": [
+            0.0,
+            0.0,
+            0.4
+          ],
+          "equippedItem": "none",
+          "emotion": "shocked",
+          "actionBeats": [
+            {
+              "start": 0.0,
+              "end": 0.167,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.167,
+              "end": 0.333,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.333,
+              "end": 0.5,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.5,
+              "end": 0.667,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.667,
+              "end": 0.833,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.833,
+              "end": 1.0,
+              "action": "point",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "excited"
+            }
+          ]
+        }
+      ],
+      "soundDesign": {
+        "foleySfx": "",
+        "musicMood": "curious_mystery"
+      }
+    },
+    {
+      "id": "scene_3",
+      "title": "Beat 3",
+      "startTime": 14.902,
+      "endTime": 20.05,
+      "narrationLine": "But since that wasn't the most popular topic in the eighth grade, I decided to pick up my phone",
+      "spokenLine": "But since that wasn't the most popular topic in the eighth grade, I decided to pick up my phone",
+      "speakerId": "carter",
+      "visualAction": "1:1 CarterPCs studio shot: But since that wasn't the most popular topic in the eighth grade, I decided to p",
+      "heroProps": [],
+      "theme": "workshop_lab",
+      "biome": "workshop_lab",
+      "timeOfDay": "day",
+      "weather": "none",
+      "environment": {
+        "setting": "interior",
+        "biome": "workshop_lab",
+        "timeOfDay": "day",
+        "weather": "none",
+        "theme": "workshop_lab",
+        "skyColor": "#6C6870",
+        "horizonColor": "#6C6870",
+        "groundColor": "#202221",
+        "wallColor": "#6C6870"
+      },
+      "setPieces": [
+        {
+          "id": "carter_studio_3",
+          "kind": "workshop_lab",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "color": "#6C6870",
+          "accentColor": "#A855F7",
+          "state": "intact",
+          "primitives": [
+            {
+              "shape": "box",
+              "position": [
+                0,
+                2.2,
+                -1.6
+              ],
+              "scale": [
+                6.5,
+                4.4,
+                0.2
+              ],
+              "color": "#6C6870",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "box",
+              "position": [
+                0,
+                1.32,
+                -0.18
+              ],
+              "scale": [
+                0.56,
+                0.72,
+                0.16
+              ],
+              "color": "#E5E0D5",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "box",
+              "position": [
+                0,
+                1.72,
+                -0.16
+              ],
+              "scale": [
+                0.36,
+                0.22,
+                0.14
+              ],
+              "color": "#D6CFC2",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.72,
+                1.95,
+                -1.45
+              ],
+              "rotation": [
+                1.57,
+                0,
+                0
+              ],
+              "scale": [
+                0.36,
+                0.06,
+                0.36
+              ],
+              "color": "#E2E8F0",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.36,
+                2.22,
+                -1.45
+              ],
+              "rotation": [
+                1.57,
+                0,
+                0
+              ],
+              "scale": [
+                0.36,
+                0.06,
+                0.36
+              ],
+              "color": "#CBD5E1",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.72,
+                2.48,
+                -1.45
+              ],
+              "rotation": [
+                1.57,
+                0,
+                0
+              ],
+              "scale": [
+                0.36,
+                0.06,
+                0.36
+              ],
+              "color": "#F1F5F9",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "box",
+              "position": [
+                0.85,
+                2.15,
+                -1.45
+              ],
+              "scale": [
+                0.55,
+                0.72,
+                0.05
+              ],
+              "color": "#1E293B",
+              "materialStyle": "wood",
+              "animate": "none"
+            },
+            {
+              "shape": "box",
+              "position": [
+                0.85,
+                2.15,
+                -1.41
+              ],
+              "scale": [
+                0.46,
+                0.62,
+                0.03
+              ],
+              "color": "#F97316",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.42,
+                0.92,
+                0.88
+              ],
+              "rotation": [
+                0.35,
+                0,
+                -0.55
+              ],
+              "scale": [
+                0.04,
+                0.65,
+                0.04
+              ],
+              "color": "#18181B",
+              "materialStyle": "steel",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.2,
+                1.18,
+                0.94
+              ],
+              "rotation": [
+                0.4,
+                0,
+                -0.65
+              ],
+              "scale": [
+                0.11,
+                0.28,
+                0.11
+              ],
+              "color": "#27272A",
+              "materialStyle": "steel",
+              "animate": "none"
+            },
+            {
+              "shape": "sphere",
+              "position": [
+                -0.11,
+                1.28,
+                0.96
+              ],
+              "scale": [
+                0.11,
+                0.11,
+                0.11
+              ],
+              "color": "#09090B",
+              "materialStyle": "stone",
+              "animate": "none"
+            }
+          ]
+        }
+      ],
+      "worldSigns": [],
+      "sceneEffects": [],
+      "transition": {
+        "type": "cut",
+        "durationSeconds": 0.1
+      },
+      "camera": {
+        "startTime": 14.902,
+        "endTime": 20.05,
+        "shotType": "CLOSE_REACTION",
+        "startPos": [
+          -0.18,
+          1.54,
+          2.25
+        ],
+        "endPos": [
+          0.054,
+          1.54,
+          2.05
+        ],
+        "lookAtTarget": [
+          0,
+          1.44,
+          0.4
+        ],
+        "fovStart": 40.0,
+        "fovEnd": 39.0,
+        "dutchTilt": 0.0,
+        "shakeIntensity": 0.01,
+        "ease": "snap_settle"
+      },
+      "actorEvents": [
+        {
+          "actorId": "carter",
+          "action": "react_surprise",
+          "actionDetail": "Speaking verbatim line (react_surprise)",
+          "startTime": 14.902,
+          "endTime": 20.05,
+          "startPos": [
+            0,
+            0,
+            0.4
+          ],
+          "targetPos": [
+            0.0,
+            0.0,
+            0.4
+          ],
+          "equippedItem": "none",
+          "emotion": "shocked",
+          "actionBeats": [
+            {
+              "start": 0.0,
+              "end": 0.111,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.111,
+              "end": 0.222,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.222,
+              "end": 0.333,
+              "action": "inspect_standing",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.333,
+              "end": 0.444,
+              "action": "talk",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "excited"
+            },
+            {
+              "start": 0.444,
+              "end": 0.556,
+              "action": "point",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "confident"
+            },
+            {
+              "start": 0.556,
+              "end": 0.667,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "excited"
+            },
+            {
+              "start": 0.667,
+              "end": 0.778,
+              "action": "talk",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "confident"
+            },
+            {
+              "start": 0.778,
+              "end": 0.889,
+              "action": "inspect_standing",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "confident"
+            },
+            {
+              "start": 0.889,
+              "end": 1.0,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            }
+          ]
+        }
+      ],
+      "soundDesign": {
+        "foleySfx": "",
+        "musicMood": "curious_mystery"
+      }
+    },
+    {
+      "id": "scene_4",
+      "title": "Beat 4",
+      "startTime": 20.05,
+      "endTime": 23.031,
+      "narrationLine": "and speak into the void of TikTok instead. And to my",
+      "spokenLine": "and speak into the void of TikTok instead. And to my",
+      "speakerId": "carter",
+      "visualAction": "1:1 CarterPCs studio shot: and speak into the void of TikTok instead. And to my",
+      "heroProps": [],
+      "theme": "workshop_lab",
+      "biome": "workshop_lab",
+      "timeOfDay": "day",
+      "weather": "none",
+      "environment": {
+        "setting": "interior",
+        "biome": "workshop_lab",
+        "timeOfDay": "day",
+        "weather": "none",
+        "theme": "workshop_lab",
+        "skyColor": "#777F66",
+        "horizonColor": "#777F66",
+        "groundColor": "#475D71",
+        "wallColor": "#777F66"
+      },
+      "setPieces": [
+        {
+          "id": "carter_studio_4",
+          "kind": "workshop_lab",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "color": "#777F66",
+          "accentColor": "#A855F7",
+          "state": "intact",
+          "primitives": [
+            {
+              "shape": "box",
+              "position": [
+                0,
+                2.2,
+                -1.6
+              ],
+              "scale": [
+                6.5,
+                4.4,
+                0.2
+              ],
+              "color": "#777F66",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "box",
+              "position": [
+                0,
+                1.32,
+                -0.18
+              ],
+              "scale": [
+                0.56,
+                0.72,
+                0.16
+              ],
+              "color": "#E5E0D5",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "box",
+              "position": [
+                0,
+                1.72,
+                -0.16
+              ],
+              "scale": [
+                0.36,
+                0.22,
+                0.14
+              ],
+              "color": "#D6CFC2",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.72,
+                1.95,
+                -1.45
+              ],
+              "rotation": [
+                1.57,
+                0,
+                0
+              ],
+              "scale": [
+                0.36,
+                0.06,
+                0.36
+              ],
+              "color": "#E2E8F0",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.36,
+                2.22,
+                -1.45
+              ],
+              "rotation": [
+                1.57,
+                0,
+                0
+              ],
+              "scale": [
+                0.36,
+                0.06,
+                0.36
+              ],
+              "color": "#CBD5E1",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.72,
+                2.48,
+                -1.45
+              ],
+              "rotation": [
+                1.57,
+                0,
+                0
+              ],
+              "scale": [
+                0.36,
+                0.06,
+                0.36
+              ],
+              "color": "#F1F5F9",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "box",
+              "position": [
+                0.85,
+                2.15,
+                -1.45
+              ],
+              "scale": [
+                0.55,
+                0.72,
+                0.05
+              ],
+              "color": "#1E293B",
+              "materialStyle": "wood",
+              "animate": "none"
+            },
+            {
+              "shape": "box",
+              "position": [
+                0.85,
+                2.15,
+                -1.41
+              ],
+              "scale": [
+                0.46,
+                0.62,
+                0.03
+              ],
+              "color": "#F97316",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.42,
+                0.92,
+                0.88
+              ],
+              "rotation": [
+                0.35,
+                0,
+                -0.55
+              ],
+              "scale": [
+                0.04,
+                0.65,
+                0.04
+              ],
+              "color": "#18181B",
+              "materialStyle": "steel",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.2,
+                1.18,
+                0.94
+              ],
+              "rotation": [
+                0.4,
+                0,
+                -0.65
+              ],
+              "scale": [
+                0.11,
+                0.28,
+                0.11
+              ],
+              "color": "#27272A",
+              "materialStyle": "steel",
+              "animate": "none"
+            },
+            {
+              "shape": "sphere",
+              "position": [
+                -0.11,
+                1.28,
+                0.96
+              ],
+              "scale": [
+                0.11,
+                0.11,
+                0.11
+              ],
+              "color": "#09090B",
+              "materialStyle": "stone",
+              "animate": "none"
+            }
+          ]
+        }
+      ],
+      "worldSigns": [],
+      "sceneEffects": [],
+      "transition": {
+        "type": "cut",
+        "durationSeconds": 0.1
+      },
+      "camera": {
+        "startTime": 20.05,
+        "endTime": 23.031,
+        "shotType": "CLOSE_REACTION",
+        "startPos": [
+          0.18,
+          1.54,
+          2.25
+        ],
+        "endPos": [
+          -0.054,
+          1.54,
+          2.05
+        ],
+        "lookAtTarget": [
+          0,
+          1.44,
+          0.4
+        ],
+        "fovStart": 40.0,
+        "fovEnd": 39.0,
+        "dutchTilt": 0.0,
+        "shakeIntensity": 0.01,
+        "ease": "snap_settle"
+      },
+      "actorEvents": [
+        {
+          "actorId": "carter",
+          "action": "react_surprise",
+          "actionDetail": "Speaking verbatim line (react_surprise)",
+          "startTime": 20.05,
+          "endTime": 23.031,
+          "startPos": [
+            0,
+            0,
+            0.4
+          ],
+          "targetPos": [
+            0.0,
+            0.0,
+            0.4
+          ],
+          "equippedItem": "none",
+          "emotion": "shocked",
+          "actionBeats": [
+            {
+              "start": 0.0,
+              "end": 0.167,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.167,
+              "end": 0.333,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.333,
+              "end": 0.5,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.5,
+              "end": 0.667,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.667,
+              "end": 0.833,
+              "action": "inspect_standing",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "excited"
+            },
+            {
+              "start": 0.833,
+              "end": 1.0,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            }
+          ]
+        }
+      ],
+      "soundDesign": {
+        "foleySfx": "",
+        "musicMood": "curious_mystery"
+      }
+    },
+    {
+      "id": "scene_5",
+      "title": "Beat 5",
+      "startTime": 23.031,
+      "endTime": 26.283,
+      "narrationLine": "my surprise, you guys spoke back. So I kinda just kept going.",
+      "spokenLine": "my surprise, you guys spoke back. So I kinda just kept going.",
+      "speakerId": "carter",
+      "visualAction": "1:1 CarterPCs studio shot: my surprise, you guys spoke back. So I kinda just kept going.",
+      "heroProps": [],
+      "theme": "workshop_lab",
+      "biome": "workshop_lab",
+      "timeOfDay": "day",
+      "weather": "none",
+      "environment": {
+        "setting": "interior",
+        "biome": "workshop_lab",
+        "timeOfDay": "day",
+        "weather": "none",
+        "theme": "workshop_lab",
+        "skyColor": "#67656F",
+        "horizonColor": "#67656F",
+        "groundColor": "#1E2122",
+        "wallColor": "#67656F"
+      },
+      "setPieces": [
+        {
+          "id": "carter_studio_5",
+          "kind": "workshop_lab",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "color": "#67656F",
+          "accentColor": "#A855F7",
+          "state": "intact",
+          "primitives": [
+            {
+              "shape": "box",
+              "position": [
+                0,
+                2.2,
+                -1.6
+              ],
+              "scale": [
+                6.5,
+                4.4,
+                0.2
+              ],
+              "color": "#67656F",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "box",
+              "position": [
+                0,
+                1.32,
+                -0.18
+              ],
+              "scale": [
+                0.56,
+                0.72,
+                0.16
+              ],
+              "color": "#E5E0D5",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "box",
+              "position": [
+                0,
+                1.72,
+                -0.16
+              ],
+              "scale": [
+                0.36,
+                0.22,
+                0.14
+              ],
+              "color": "#D6CFC2",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.72,
+                1.95,
+                -1.45
+              ],
+              "rotation": [
+                1.57,
+                0,
+                0
+              ],
+              "scale": [
+                0.36,
+                0.06,
+                0.36
+              ],
+              "color": "#E2E8F0",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.36,
+                2.22,
+                -1.45
+              ],
+              "rotation": [
+                1.57,
+                0,
+                0
+              ],
+              "scale": [
+                0.36,
+                0.06,
+                0.36
+              ],
+              "color": "#CBD5E1",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.72,
+                2.48,
+                -1.45
+              ],
+              "rotation": [
+                1.57,
+                0,
+                0
+              ],
+              "scale": [
+                0.36,
+                0.06,
+                0.36
+              ],
+              "color": "#F1F5F9",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "box",
+              "position": [
+                0.85,
+                2.15,
+                -1.45
+              ],
+              "scale": [
+                0.55,
+                0.72,
+                0.05
+              ],
+              "color": "#1E293B",
+              "materialStyle": "wood",
+              "animate": "none"
+            },
+            {
+              "shape": "box",
+              "position": [
+                0.85,
+                2.15,
+                -1.41
+              ],
+              "scale": [
+                0.46,
+                0.62,
+                0.03
+              ],
+              "color": "#F97316",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.42,
+                0.92,
+                0.88
+              ],
+              "rotation": [
+                0.35,
+                0,
+                -0.55
+              ],
+              "scale": [
+                0.04,
+                0.65,
+                0.04
+              ],
+              "color": "#18181B",
+              "materialStyle": "steel",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.2,
+                1.18,
+                0.94
+              ],
+              "rotation": [
+                0.4,
+                0,
+                -0.65
+              ],
+              "scale": [
+                0.11,
+                0.28,
+                0.11
+              ],
+              "color": "#27272A",
+              "materialStyle": "steel",
+              "animate": "none"
+            },
+            {
+              "shape": "sphere",
+              "position": [
+                -0.11,
+                1.28,
+                0.96
+              ],
+              "scale": [
+                0.11,
+                0.11,
+                0.11
+              ],
+              "color": "#09090B",
+              "materialStyle": "stone",
+              "animate": "none"
+            }
+          ]
+        }
+      ],
+      "worldSigns": [],
+      "sceneEffects": [],
+      "transition": {
+        "type": "cut",
+        "durationSeconds": 0.1
+      },
+      "camera": {
+        "startTime": 23.031,
+        "endTime": 26.283,
+        "shotType": "CLOSE_REACTION",
+        "startPos": [
+          -0.18,
+          1.54,
+          2.25
+        ],
+        "endPos": [
+          0.054,
+          1.54,
+          2.05
+        ],
+        "lookAtTarget": [
+          0,
+          1.44,
+          0.4
+        ],
+        "fovStart": 40.0,
+        "fovEnd": 39.0,
+        "dutchTilt": 0.0,
+        "shakeIntensity": 0.01,
+        "ease": "snap_settle"
+      },
+      "actorEvents": [
+        {
+          "actorId": "carter",
+          "action": "react_surprise",
+          "actionDetail": "Speaking verbatim line (react_surprise)",
+          "startTime": 23.031,
+          "endTime": 26.283,
+          "startPos": [
+            0,
+            0,
+            0.4
+          ],
+          "targetPos": [
+            0.0,
+            0.0,
+            0.4
+          ],
+          "equippedItem": "none",
+          "emotion": "shocked",
+          "actionBeats": [
+            {
+              "start": 0.0,
+              "end": 0.143,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.143,
+              "end": 0.286,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.286,
+              "end": 0.429,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.429,
+              "end": 0.571,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "excited"
+            },
+            {
+              "start": 0.571,
+              "end": 0.714,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.714,
+              "end": 0.857,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.857,
+              "end": 1.0,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            }
+          ]
+        }
+      ],
+      "soundDesign": {
+        "foleySfx": "",
+        "musicMood": "curious_mystery"
+      }
+    },
+    {
+      "id": "scene_6",
+      "title": "Beat 6",
+      "startTime": 26.283,
+      "endTime": 29.805,
+      "narrationLine": "And now I post four videos a day about the most interesting products",
+      "spokenLine": "And now I post four videos a day about the most interesting products",
+      "speakerId": "carter",
+      "visualAction": "1:1 CarterPCs studio shot: And now I post four videos a day about the most interesting products",
+      "heroProps": [],
+      "theme": "workshop_lab",
+      "biome": "workshop_lab",
+      "timeOfDay": "day",
+      "weather": "none",
+      "environment": {
+        "setting": "interior",
+        "biome": "workshop_lab",
+        "timeOfDay": "day",
+        "weather": "none",
+        "theme": "workshop_lab",
+        "skyColor": "#453433",
+        "horizonColor": "#453433",
+        "groundColor": "#C2ABA5",
+        "wallColor": "#453433"
+      },
+      "setPieces": [
+        {
+          "id": "carter_studio_6",
+          "kind": "workshop_lab",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "color": "#453433",
+          "accentColor": "#A855F7",
+          "state": "intact",
+          "primitives": [
+            {
+              "shape": "box",
+              "position": [
+                0,
+                2.2,
+                -1.6
+              ],
+              "scale": [
+                6.5,
+                4.4,
+                0.2
+              ],
+              "color": "#453433",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "box",
+              "position": [
+                0,
+                1.32,
+                -0.18
+              ],
+              "scale": [
+                0.56,
+                0.72,
+                0.16
+              ],
+              "color": "#E5E0D5",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "box",
+              "position": [
+                0,
+                1.72,
+                -0.16
+              ],
+              "scale": [
+                0.36,
+                0.22,
+                0.14
+              ],
+              "color": "#D6CFC2",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.72,
+                1.95,
+                -1.45
+              ],
+              "rotation": [
+                1.57,
+                0,
+                0
+              ],
+              "scale": [
+                0.36,
+                0.06,
+                0.36
+              ],
+              "color": "#E2E8F0",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.36,
+                2.22,
+                -1.45
+              ],
+              "rotation": [
+                1.57,
+                0,
+                0
+              ],
+              "scale": [
+                0.36,
+                0.06,
+                0.36
+              ],
+              "color": "#CBD5E1",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.72,
+                2.48,
+                -1.45
+              ],
+              "rotation": [
+                1.57,
+                0,
+                0
+              ],
+              "scale": [
+                0.36,
+                0.06,
+                0.36
+              ],
+              "color": "#F1F5F9",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "box",
+              "position": [
+                0.85,
+                2.15,
+                -1.45
+              ],
+              "scale": [
+                0.55,
+                0.72,
+                0.05
+              ],
+              "color": "#1E293B",
+              "materialStyle": "wood",
+              "animate": "none"
+            },
+            {
+              "shape": "box",
+              "position": [
+                0.85,
+                2.15,
+                -1.41
+              ],
+              "scale": [
+                0.46,
+                0.62,
+                0.03
+              ],
+              "color": "#F97316",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.42,
+                0.92,
+                0.88
+              ],
+              "rotation": [
+                0.35,
+                0,
+                -0.55
+              ],
+              "scale": [
+                0.04,
+                0.65,
+                0.04
+              ],
+              "color": "#18181B",
+              "materialStyle": "steel",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.2,
+                1.18,
+                0.94
+              ],
+              "rotation": [
+                0.4,
+                0,
+                -0.65
+              ],
+              "scale": [
+                0.11,
+                0.28,
+                0.11
+              ],
+              "color": "#27272A",
+              "materialStyle": "steel",
+              "animate": "none"
+            },
+            {
+              "shape": "sphere",
+              "position": [
+                -0.11,
+                1.28,
+                0.96
+              ],
+              "scale": [
+                0.11,
+                0.11,
+                0.11
+              ],
+              "color": "#09090B",
+              "materialStyle": "stone",
+              "animate": "none"
+            }
+          ]
+        }
+      ],
+      "worldSigns": [],
+      "sceneEffects": [],
+      "transition": {
+        "type": "cut",
+        "durationSeconds": 0.1
+      },
+      "camera": {
+        "startTime": 26.283,
+        "endTime": 29.805,
+        "shotType": "CLOSE_REACTION",
+        "startPos": [
+          0.18,
+          1.54,
+          2.25
+        ],
+        "endPos": [
+          -0.054,
+          1.54,
+          2.05
+        ],
+        "lookAtTarget": [
+          0,
+          1.44,
+          0.4
+        ],
+        "fovStart": 40.0,
+        "fovEnd": 39.0,
+        "dutchTilt": 0.0,
+        "shakeIntensity": 0.01,
+        "ease": "snap_settle"
+      },
+      "actorEvents": [
+        {
+          "actorId": "carter",
+          "action": "react_surprise",
+          "actionDetail": "Speaking verbatim line (react_surprise)",
+          "startTime": 26.283,
+          "endTime": 29.805,
+          "startPos": [
+            0,
+            0,
+            0.4
+          ],
+          "targetPos": [
+            0.0,
+            0.0,
+            0.4
+          ],
+          "equippedItem": "none",
+          "emotion": "shocked",
+          "actionBeats": [
+            {
+              "start": 0.0,
+              "end": 0.143,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.143,
+              "end": 0.286,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.286,
+              "end": 0.429,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.429,
+              "end": 0.571,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.571,
+              "end": 0.714,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.714,
+              "end": 0.857,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.857,
+              "end": 1.0,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            }
+          ]
+        }
+      ],
+      "soundDesign": {
+        "foleySfx": "",
+        "musicMood": "curious_mystery"
+      }
+    },
+    {
+      "id": "scene_7",
+      "title": "Beat 7",
+      "startTime": 29.805,
+      "endTime": 33.057,
+      "narrationLine": "products and stories I come across. From PCs to phones to EVs",
+      "spokenLine": "products and stories I come across. From PCs to phones to EVs",
+      "speakerId": "carter",
+      "visualAction": "1:1 CarterPCs studio shot: products and stories I come across. From PCs to phones to EVs",
+      "heroProps": [],
+      "theme": "workshop_lab",
+      "biome": "workshop_lab",
+      "timeOfDay": "day",
+      "weather": "none",
+      "environment": {
+        "setting": "interior",
+        "biome": "workshop_lab",
+        "timeOfDay": "day",
+        "weather": "none",
+        "theme": "workshop_lab",
+        "skyColor": "#F5FAF6",
+        "horizonColor": "#F5FAF6",
+        "groundColor": "#3E2D2B",
+        "wallColor": "#F5FAF6"
+      },
+      "setPieces": [
+        {
+          "id": "carter_studio_7",
+          "kind": "workshop_lab",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "color": "#F5FAF6",
+          "accentColor": "#A855F7",
+          "state": "intact",
+          "primitives": [
+            {
+              "shape": "box",
+              "position": [
+                0,
+                2.2,
+                -1.6
+              ],
+              "scale": [
+                6.5,
+                4.4,
+                0.2
+              ],
+              "color": "#F5FAF6",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "box",
+              "position": [
+                0,
+                1.32,
+                -0.18
+              ],
+              "scale": [
+                0.56,
+                0.72,
+                0.16
+              ],
+              "color": "#E5E0D5",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "box",
+              "position": [
+                0,
+                1.72,
+                -0.16
+              ],
+              "scale": [
+                0.36,
+                0.22,
+                0.14
+              ],
+              "color": "#D6CFC2",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.72,
+                1.95,
+                -1.45
+              ],
+              "rotation": [
+                1.57,
+                0,
+                0
+              ],
+              "scale": [
+                0.36,
+                0.06,
+                0.36
+              ],
+              "color": "#E2E8F0",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.36,
+                2.22,
+                -1.45
+              ],
+              "rotation": [
+                1.57,
+                0,
+                0
+              ],
+              "scale": [
+                0.36,
+                0.06,
+                0.36
+              ],
+              "color": "#CBD5E1",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.72,
+                2.48,
+                -1.45
+              ],
+              "rotation": [
+                1.57,
+                0,
+                0
+              ],
+              "scale": [
+                0.36,
+                0.06,
+                0.36
+              ],
+              "color": "#F1F5F9",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "box",
+              "position": [
+                0.85,
+                2.15,
+                -1.45
+              ],
+              "scale": [
+                0.55,
+                0.72,
+                0.05
+              ],
+              "color": "#1E293B",
+              "materialStyle": "wood",
+              "animate": "none"
+            },
+            {
+              "shape": "box",
+              "position": [
+                0.85,
+                2.15,
+                -1.41
+              ],
+              "scale": [
+                0.46,
+                0.62,
+                0.03
+              ],
+              "color": "#F97316",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.42,
+                0.92,
+                0.88
+              ],
+              "rotation": [
+                0.35,
+                0,
+                -0.55
+              ],
+              "scale": [
+                0.04,
+                0.65,
+                0.04
+              ],
+              "color": "#18181B",
+              "materialStyle": "steel",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.2,
+                1.18,
+                0.94
+              ],
+              "rotation": [
+                0.4,
+                0,
+                -0.65
+              ],
+              "scale": [
+                0.11,
+                0.28,
+                0.11
+              ],
+              "color": "#27272A",
+              "materialStyle": "steel",
+              "animate": "none"
+            },
+            {
+              "shape": "sphere",
+              "position": [
+                -0.11,
+                1.28,
+                0.96
+              ],
+              "scale": [
+                0.11,
+                0.11,
+                0.11
+              ],
+              "color": "#09090B",
+              "materialStyle": "stone",
+              "animate": "none"
+            }
+          ]
+        }
+      ],
+      "worldSigns": [],
+      "sceneEffects": [],
+      "transition": {
+        "type": "cut",
+        "durationSeconds": 0.1
+      },
+      "camera": {
+        "startTime": 29.805,
+        "endTime": 33.057,
+        "shotType": "CLOSE_REACTION",
+        "startPos": [
+          -0.18,
+          1.54,
+          2.25
+        ],
+        "endPos": [
+          0.054,
+          1.54,
+          2.05
+        ],
+        "lookAtTarget": [
+          0,
+          1.44,
+          0.4
+        ],
+        "fovStart": 40.0,
+        "fovEnd": 39.0,
+        "dutchTilt": 0.0,
+        "shakeIntensity": 0.01,
+        "ease": "snap_settle"
+      },
+      "actorEvents": [
+        {
+          "actorId": "carter",
+          "action": "react_surprise",
+          "actionDetail": "Speaking verbatim line (react_surprise)",
+          "startTime": 29.805,
+          "endTime": 33.057,
+          "startPos": [
+            0,
+            0,
+            0.4
+          ],
+          "targetPos": [
+            0.0,
+            0.0,
+            0.4
+          ],
+          "equippedItem": "none",
+          "emotion": "shocked",
+          "actionBeats": [
+            {
+              "start": 0.0,
+              "end": 0.143,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.143,
+              "end": 0.286,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.286,
+              "end": 0.429,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.429,
+              "end": 0.571,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.571,
+              "end": 0.714,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.714,
+              "end": 0.857,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.857,
+              "end": 1.0,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            }
+          ]
+        }
+      ],
+      "soundDesign": {
+        "foleySfx": "",
+        "musicMood": "curious_mystery"
+      }
+    },
+    {
+      "id": "scene_8",
+      "title": "Beat 8",
+      "startTime": 33.057,
+      "endTime": 38.205,
+      "narrationLine": "to my baseless personal opinions, I gotta be honest about what this channel is. I can't lie. But hey,",
+      "spokenLine": "to my baseless personal opinions, I gotta be honest about what this channel is. I can't lie. But hey,",
+      "speakerId": "carter",
+      "visualAction": "1:1 CarterPCs studio shot: to my baseless personal opinions, I gotta be honest about what this channel is. ",
+      "heroProps": [],
+      "theme": "workshop_lab",
+      "biome": "workshop_lab",
+      "timeOfDay": "day",
+      "weather": "none",
+      "environment": {
+        "setting": "interior",
+        "biome": "workshop_lab",
+        "timeOfDay": "day",
+        "weather": "none",
+        "theme": "workshop_lab",
+        "skyColor": "#4C4362",
+        "horizonColor": "#4C4362",
+        "groundColor": "#16191B",
+        "wallColor": "#4C4362"
+      },
+      "setPieces": [
+        {
+          "id": "carter_studio_8",
+          "kind": "workshop_lab",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "color": "#4C4362",
+          "accentColor": "#A855F7",
+          "state": "intact",
+          "primitives": [
+            {
+              "shape": "box",
+              "position": [
+                0,
+                2.2,
+                -1.6
+              ],
+              "scale": [
+                6.5,
+                4.4,
+                0.2
+              ],
+              "color": "#4C4362",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "box",
+              "position": [
+                0,
+                1.32,
+                -0.18
+              ],
+              "scale": [
+                0.56,
+                0.72,
+                0.16
+              ],
+              "color": "#E5E0D5",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "box",
+              "position": [
+                0,
+                1.72,
+                -0.16
+              ],
+              "scale": [
+                0.36,
+                0.22,
+                0.14
+              ],
+              "color": "#D6CFC2",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.72,
+                1.95,
+                -1.45
+              ],
+              "rotation": [
+                1.57,
+                0,
+                0
+              ],
+              "scale": [
+                0.36,
+                0.06,
+                0.36
+              ],
+              "color": "#E2E8F0",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.36,
+                2.22,
+                -1.45
+              ],
+              "rotation": [
+                1.57,
+                0,
+                0
+              ],
+              "scale": [
+                0.36,
+                0.06,
+                0.36
+              ],
+              "color": "#CBD5E1",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.72,
+                2.48,
+                -1.45
+              ],
+              "rotation": [
+                1.57,
+                0,
+                0
+              ],
+              "scale": [
+                0.36,
+                0.06,
+                0.36
+              ],
+              "color": "#F1F5F9",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "box",
+              "position": [
+                0.85,
+                2.15,
+                -1.45
+              ],
+              "scale": [
+                0.55,
+                0.72,
+                0.05
+              ],
+              "color": "#1E293B",
+              "materialStyle": "wood",
+              "animate": "none"
+            },
+            {
+              "shape": "box",
+              "position": [
+                0.85,
+                2.15,
+                -1.41
+              ],
+              "scale": [
+                0.46,
+                0.62,
+                0.03
+              ],
+              "color": "#F97316",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.42,
+                0.92,
+                0.88
+              ],
+              "rotation": [
+                0.35,
+                0,
+                -0.55
+              ],
+              "scale": [
+                0.04,
+                0.65,
+                0.04
+              ],
+              "color": "#18181B",
+              "materialStyle": "steel",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.2,
+                1.18,
+                0.94
+              ],
+              "rotation": [
+                0.4,
+                0,
+                -0.65
+              ],
+              "scale": [
+                0.11,
+                0.28,
+                0.11
+              ],
+              "color": "#27272A",
+              "materialStyle": "steel",
+              "animate": "none"
+            },
+            {
+              "shape": "sphere",
+              "position": [
+                -0.11,
+                1.28,
+                0.96
+              ],
+              "scale": [
+                0.11,
+                0.11,
+                0.11
+              ],
+              "color": "#09090B",
+              "materialStyle": "stone",
+              "animate": "none"
+            }
+          ]
+        }
+      ],
+      "worldSigns": [],
+      "sceneEffects": [],
+      "transition": {
+        "type": "cut",
+        "durationSeconds": 0.1
+      },
+      "camera": {
+        "startTime": 33.057,
+        "endTime": 38.205,
+        "shotType": "CLOSE_REACTION",
+        "startPos": [
+          0.18,
+          1.54,
+          2.25
+        ],
+        "endPos": [
+          -0.054,
+          1.54,
+          2.05
+        ],
+        "lookAtTarget": [
+          0,
+          1.44,
+          0.4
+        ],
+        "fovStart": 40.0,
+        "fovEnd": 39.0,
+        "dutchTilt": 0.0,
+        "shakeIntensity": 0.01,
+        "ease": "snap_settle"
+      },
+      "actorEvents": [
+        {
+          "actorId": "carter",
+          "action": "react_surprise",
+          "actionDetail": "Speaking verbatim line (react_surprise)",
+          "startTime": 33.057,
+          "endTime": 38.205,
+          "startPos": [
+            0,
+            0,
+            0.4
+          ],
+          "targetPos": [
+            0.0,
+            0.0,
+            0.4
+          ],
+          "equippedItem": "none",
+          "emotion": "shocked",
+          "actionBeats": [
+            {
+              "start": 0.0,
+              "end": 0.091,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.091,
+              "end": 0.182,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.182,
+              "end": 0.273,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.273,
+              "end": 0.364,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.364,
+              "end": 0.455,
+              "action": "talk",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "excited"
+            },
+            {
+              "start": 0.455,
+              "end": 0.545,
+              "action": "talk",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "confident"
+            },
+            {
+              "start": 0.545,
+              "end": 0.636,
+              "action": "talk",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "confident"
+            },
+            {
+              "start": 0.636,
+              "end": 0.727,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "excited"
+            },
+            {
+              "start": 0.727,
+              "end": 0.818,
+              "action": "inspect_standing",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "confident"
+            },
+            {
+              "start": 0.818,
+              "end": 0.909,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.909,
+              "end": 1.0,
+              "action": "talk",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "excited"
+            }
+          ]
+        }
+      ],
+      "soundDesign": {
+        "foleySfx": "",
+        "musicMood": "curious_mystery"
+      }
+    },
+    {
+      "id": "scene_9",
+      "title": "Beat 9",
+      "startTime": 38.205,
+      "endTime": 41.728,
+      "narrationLine": "But hey, if you wanna come along, you know what buttons to press.",
+      "spokenLine": "But hey, if you wanna come along, you know what buttons to press.",
+      "speakerId": "carter",
+      "visualAction": "1:1 CarterPCs studio shot: But hey, if you wanna come along, you know what buttons to press.",
+      "heroProps": [],
+      "theme": "workshop_lab",
+      "biome": "workshop_lab",
+      "timeOfDay": "day",
+      "weather": "none",
+      "environment": {
+        "setting": "interior",
+        "biome": "workshop_lab",
+        "timeOfDay": "day",
+        "weather": "none",
+        "theme": "workshop_lab",
+        "skyColor": "#2C1E22",
+        "horizonColor": "#2C1E22",
+        "groundColor": "#615583",
+        "wallColor": "#2C1E22"
+      },
+      "setPieces": [
+        {
+          "id": "carter_studio_9",
+          "kind": "workshop_lab",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "color": "#2C1E22",
+          "accentColor": "#A855F7",
+          "state": "intact",
+          "primitives": [
+            {
+              "shape": "box",
+              "position": [
+                0,
+                2.2,
+                -1.6
+              ],
+              "scale": [
+                6.5,
+                4.4,
+                0.2
+              ],
+              "color": "#2C1E22",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "box",
+              "position": [
+                0,
+                1.32,
+                -0.18
+              ],
+              "scale": [
+                0.56,
+                0.72,
+                0.16
+              ],
+              "color": "#E5E0D5",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "box",
+              "position": [
+                0,
+                1.72,
+                -0.16
+              ],
+              "scale": [
+                0.36,
+                0.22,
+                0.14
+              ],
+              "color": "#D6CFC2",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.72,
+                1.95,
+                -1.45
+              ],
+              "rotation": [
+                1.57,
+                0,
+                0
+              ],
+              "scale": [
+                0.36,
+                0.06,
+                0.36
+              ],
+              "color": "#E2E8F0",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.36,
+                2.22,
+                -1.45
+              ],
+              "rotation": [
+                1.57,
+                0,
+                0
+              ],
+              "scale": [
+                0.36,
+                0.06,
+                0.36
+              ],
+              "color": "#CBD5E1",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.72,
+                2.48,
+                -1.45
+              ],
+              "rotation": [
+                1.57,
+                0,
+                0
+              ],
+              "scale": [
+                0.36,
+                0.06,
+                0.36
+              ],
+              "color": "#F1F5F9",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "box",
+              "position": [
+                0.85,
+                2.15,
+                -1.45
+              ],
+              "scale": [
+                0.55,
+                0.72,
+                0.05
+              ],
+              "color": "#1E293B",
+              "materialStyle": "wood",
+              "animate": "none"
+            },
+            {
+              "shape": "box",
+              "position": [
+                0.85,
+                2.15,
+                -1.41
+              ],
+              "scale": [
+                0.46,
+                0.62,
+                0.03
+              ],
+              "color": "#F97316",
+              "materialStyle": "stone",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.42,
+                0.92,
+                0.88
+              ],
+              "rotation": [
+                0.35,
+                0,
+                -0.55
+              ],
+              "scale": [
+                0.04,
+                0.65,
+                0.04
+              ],
+              "color": "#18181B",
+              "materialStyle": "steel",
+              "animate": "none"
+            },
+            {
+              "shape": "cylinder",
+              "position": [
+                -0.2,
+                1.18,
+                0.94
+              ],
+              "rotation": [
+                0.4,
+                0,
+                -0.65
+              ],
+              "scale": [
+                0.11,
+                0.28,
+                0.11
+              ],
+              "color": "#27272A",
+              "materialStyle": "steel",
+              "animate": "none"
+            },
+            {
+              "shape": "sphere",
+              "position": [
+                -0.11,
+                1.28,
+                0.96
+              ],
+              "scale": [
+                0.11,
+                0.11,
+                0.11
+              ],
+              "color": "#09090B",
+              "materialStyle": "stone",
+              "animate": "none"
+            }
+          ]
+        }
+      ],
+      "worldSigns": [],
+      "sceneEffects": [],
+      "transition": {
+        "type": "cut",
+        "durationSeconds": 0.1
+      },
+      "camera": {
+        "startTime": 38.205,
+        "endTime": 41.728,
+        "shotType": "CLOSE_REACTION",
+        "startPos": [
+          -0.18,
+          1.54,
+          2.25
+        ],
+        "endPos": [
+          0.054,
+          1.54,
+          2.05
+        ],
+        "lookAtTarget": [
+          0,
+          1.44,
+          0.4
+        ],
+        "fovStart": 40.0,
+        "fovEnd": 39.0,
+        "dutchTilt": 0.0,
+        "shakeIntensity": 0.01,
+        "ease": "snap_settle"
+      },
+      "actorEvents": [
+        {
+          "actorId": "carter",
+          "action": "react_surprise",
+          "actionDetail": "Speaking verbatim line (react_surprise)",
+          "startTime": 38.205,
+          "endTime": 41.728,
+          "startPos": [
+            0,
+            0,
+            0.4
+          ],
+          "targetPos": [
+            0.0,
+            0.0,
+            0.4
+          ],
+          "equippedItem": "none",
+          "emotion": "shocked",
+          "actionBeats": [
+            {
+              "start": 0.0,
+              "end": 0.2,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.2,
+              "end": 0.4,
+              "action": "talk",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "confident"
+            },
+            {
+              "start": 0.4,
+              "end": 0.6,
+              "action": "talk",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "excited"
+            },
+            {
+              "start": 0.6,
+              "end": 0.8,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            },
+            {
+              "start": 0.8,
+              "end": 1.0,
+              "action": "celebrate",
+              "actionDetail": "1:1 video motion beat",
+              "emotion": "shocked"
+            }
+          ]
+        }
+      ],
+      "soundDesign": {
+        "foleySfx": "",
+        "musicMood": "curious_mystery"
+      }
+    }
+  ],
+  "audioTrack": "dynamic_voice.wav",
+  "wordsTimeline": [
+    {
+      "word": "Well,",
+      "s": 0.0,
+      "e": 0.22
+    },
+    {
+      "word": "it's",
+      "s": 0.48,
+      "e": 0.6
+    },
+    {
+      "word": "about",
+      "s": 0.6,
+      "e": 0.78
+    },
+    {
+      "word": "that",
+      "s": 0.78,
+      "e": 0.98
+    },
+    {
+      "word": "time",
+      "s": 0.98,
+      "e": 1.22
+    },
+    {
+      "word": "again.",
+      "s": 1.22,
+      "e": 1.42
+    },
+    {
+      "word": "Welcome",
+      "s": 1.58,
+      "e": 1.76
+    },
+    {
+      "word": "back",
+      "s": 1.76,
+      "e": 2.02
+    },
+    {
+      "word": "to",
+      "s": 2.02,
+      "e": 2.18
+    },
+    {
+      "word": "the",
+      "s": 2.18,
+      "e": 2.28
+    },
+    {
+      "word": "channel.",
+      "s": 2.28,
+      "e": 2.54
+    },
+    {
+      "word": "My",
+      "s": 2.74,
+      "e": 2.79
+    },
+    {
+      "word": "name",
+      "s": 2.78,
+      "e": 2.9
+    },
+    {
+      "word": "is",
+      "s": 2.9,
+      "e": 3.06
+    },
+    {
+      "word": "Carter,",
+      "s": 3.06,
+      "e": 3.28
+    },
+    {
+      "word": "PCSmith.",
+      "s": 3.7,
+      "e": 4.3
+    },
+    {
+      "word": "I'm",
+      "s": 4.86,
+      "e": 4.96
+    },
+    {
+      "word": "21,",
+      "s": 4.96,
+      "e": 5.18
+    },
+    {
+      "word": "and",
+      "s": 5.7,
+      "e": 5.9
+    },
+    {
+      "word": "I've",
+      "s": 5.9,
+      "e": 6.02
+    },
+    {
+      "word": "been",
+      "s": 6.02,
+      "e": 6.1
+    },
+    {
+      "word": "posting",
+      "s": 6.1,
+      "e": 6.32
+    },
+    {
+      "word": "four",
+      "s": 6.32,
+      "e": 6.68
+    },
+    {
+      "word": "tech",
+      "s": 6.68,
+      "e": 6.92
+    },
+    {
+      "word": "videos",
+      "s": 6.92,
+      "e": 7.22
+    },
+    {
+      "word": "a",
+      "s": 7.22,
+      "e": 7.36
+    },
+    {
+      "word": "day",
+      "s": 7.36,
+      "e": 7.52
+    },
+    {
+      "word": "for",
+      "s": 7.52,
+      "e": 7.7
+    },
+    {
+      "word": "the",
+      "s": 7.7,
+      "e": 7.8
+    },
+    {
+      "word": "past",
+      "s": 7.8,
+      "e": 7.96
+    },
+    {
+      "word": "2",
+      "s": 7.96,
+      "e": 8.28
+    },
+    {
+      "word": ",372",
+      "s": 8.28,
+      "e": 9.84
+    },
+    {
+      "word": "days",
+      "s": 9.84,
+      "e": 11.26
+    },
+    {
+      "word": "straight.",
+      "s": 11.26,
+      "e": 12.36
+    },
+    {
+      "word": "But",
+      "s": 12.66,
+      "e": 12.72
+    },
+    {
+      "word": "that",
+      "s": 12.72,
+      "e": 12.84
+    },
+    {
+      "word": "was",
+      "s": 12.84,
+      "e": 12.96
+    },
+    {
+      "word": "never",
+      "s": 12.96,
+      "e": 13.12
+    },
+    {
+      "word": "the",
+      "s": 13.12,
+      "e": 13.3
+    },
+    {
+      "word": "plan.",
+      "s": 13.3,
+      "e": 13.52
+    },
+    {
+      "word": "Six",
+      "s": 13.62,
+      "e": 13.76
+    },
+    {
+      "word": "years",
+      "s": 13.76,
+      "e": 14.02
+    },
+    {
+      "word": "ago,",
+      "s": 14.02,
+      "e": 14.32
+    },
+    {
+      "word": "I",
+      "s": 14.52,
+      "e": 14.68
+    },
+    {
+      "word": "just",
+      "s": 14.68,
+      "e": 14.84
+    },
+    {
+      "word": "wanted",
+      "s": 14.84,
+      "e": 15.02
+    },
+    {
+      "word": "to",
+      "s": 15.02,
+      "e": 15.22
+    },
+    {
+      "word": "tell",
+      "s": 15.22,
+      "e": 15.4
+    },
+    {
+      "word": "someone",
+      "s": 15.4,
+      "e": 15.7
+    },
+    {
+      "word": "about",
+      "s": 15.7,
+      "e": 15.9
+    },
+    {
+      "word": "the",
+      "s": 15.9,
+      "e": 16.06
+    },
+    {
+      "word": "new",
+      "s": 16.06,
+      "e": 16.24
+    },
+    {
+      "word": "PC",
+      "s": 16.24,
+      "e": 16.42
+    },
+    {
+      "word": "I",
+      "s": 16.42,
+      "e": 16.72
+    },
+    {
+      "word": "built.",
+      "s": 16.72,
+      "e": 16.94
+    },
+    {
+      "word": "But",
+      "s": 17.18,
+      "e": 17.24
+    },
+    {
+      "word": "since",
+      "s": 17.24,
+      "e": 17.42
+    },
+    {
+      "word": "that",
+      "s": 17.42,
+      "e": 17.72
+    },
+    {
+      "word": "wasn't",
+      "s": 17.72,
+      "e": 18.14
+    },
+    {
+      "word": "the",
+      "s": 18.14,
+      "e": 18.24
+    },
+    {
+      "word": "most",
+      "s": 18.24,
+      "e": 18.44
+    },
+    {
+      "word": "popular",
+      "s": 18.44,
+      "e": 18.92
+    },
+    {
+      "word": "topic",
+      "s": 18.92,
+      "e": 19.28
+    },
+    {
+      "word": "in",
+      "s": 19.28,
+      "e": 19.54
+    },
+    {
+      "word": "the",
+      "s": 19.54,
+      "e": 19.64
+    },
+    {
+      "word": "eighth",
+      "s": 19.64,
+      "e": 19.8
+    },
+    {
+      "word": "grade,",
+      "s": 19.8,
+      "e": 20.02
+    },
+    {
+      "word": "I",
+      "s": 20.02,
+      "e": 20.26
+    },
+    {
+      "word": "decided",
+      "s": 20.26,
+      "e": 20.38
+    },
+    {
+      "word": "to",
+      "s": 20.38,
+      "e": 20.76
+    },
+    {
+      "word": "pick",
+      "s": 20.76,
+      "e": 20.92
+    },
+    {
+      "word": "up",
+      "s": 20.92,
+      "e": 21.08
+    },
+    {
+      "word": "my",
+      "s": 21.08,
+      "e": 21.18
+    },
+    {
+      "word": "phone",
+      "s": 21.18,
+      "e": 21.5
+    },
+    {
+      "word": "and",
+      "s": 21.5,
+      "e": 21.92
+    },
+    {
+      "word": "speak",
+      "s": 21.92,
+      "e": 22.2
+    },
+    {
+      "word": "into",
+      "s": 22.2,
+      "e": 22.48
+    },
+    {
+      "word": "the",
+      "s": 22.48,
+      "e": 22.6
+    },
+    {
+      "word": "void",
+      "s": 22.6,
+      "e": 22.9
+    },
+    {
+      "word": "of",
+      "s": 22.9,
+      "e": 22.98
+    },
+    {
+      "word": "TikTok",
+      "s": 22.98,
+      "e": 23.32
+    },
+    {
+      "word": "instead.",
+      "s": 23.32,
+      "e": 23.64
+    },
+    {
+      "word": "And",
+      "s": 23.84,
+      "e": 23.89
+    },
+    {
+      "word": "to",
+      "s": 23.88,
+      "e": 23.98
+    },
+    {
+      "word": "my",
+      "s": 23.98,
+      "e": 24.12
+    },
+    {
+      "word": "surprise,",
+      "s": 24.12,
+      "e": 24.42
+    },
+    {
+      "word": "you",
+      "s": 24.92,
+      "e": 25.12
+    },
+    {
+      "word": "guys",
+      "s": 25.12,
+      "e": 25.34
+    },
+    {
+      "word": "spoke",
+      "s": 25.34,
+      "e": 25.6
+    },
+    {
+      "word": "back.",
+      "s": 25.6,
+      "e": 25.86
+    },
+    {
+      "word": "So",
+      "s": 25.98,
+      "e": 26.08
+    },
+    {
+      "word": "I",
+      "s": 26.08,
+      "e": 26.2
+    },
+    {
+      "word": "kinda",
+      "s": 26.2,
+      "e": 26.38
+    },
+    {
+      "word": "just",
+      "s": 26.38,
+      "e": 26.68
+    },
+    {
+      "word": "kept",
+      "s": 26.68,
+      "e": 26.82
+    },
+    {
+      "word": "going.",
+      "s": 26.82,
+      "e": 27.14
+    },
+    {
+      "word": "And",
+      "s": 27.48,
+      "e": 27.54
+    },
+    {
+      "word": "now",
+      "s": 27.54,
+      "e": 27.74
+    },
+    {
+      "word": "I",
+      "s": 27.74,
+      "e": 27.9
+    },
+    {
+      "word": "post",
+      "s": 27.9,
+      "e": 28.08
+    },
+    {
+      "word": "four",
+      "s": 28.08,
+      "e": 28.36
+    },
+    {
+      "word": "videos",
+      "s": 28.36,
+      "e": 28.66
+    },
+    {
+      "word": "a",
+      "s": 28.66,
+      "e": 28.8
+    },
+    {
+      "word": "day",
+      "s": 28.8,
+      "e": 28.98
+    },
+    {
+      "word": "about",
+      "s": 28.98,
+      "e": 29.54
+    },
+    {
+      "word": "the",
+      "s": 29.54,
+      "e": 29.7
+    },
+    {
+      "word": "most",
+      "s": 29.7,
+      "e": 29.84
+    },
+    {
+      "word": "interesting",
+      "s": 29.84,
+      "e": 30.32
+    },
+    {
+      "word": "products",
+      "s": 30.32,
+      "e": 30.72
+    },
+    {
+      "word": "and",
+      "s": 30.72,
+      "e": 30.98
+    },
+    {
+      "word": "stories",
+      "s": 30.98,
+      "e": 31.22
+    },
+    {
+      "word": "I",
+      "s": 31.22,
+      "e": 31.42
+    },
+    {
+      "word": "come",
+      "s": 31.42,
+      "e": 31.54
+    },
+    {
+      "word": "across.",
+      "s": 31.54,
+      "e": 31.82
+    },
+    {
+      "word": "From",
+      "s": 32.04,
+      "e": 32.14
+    },
+    {
+      "word": "PCs",
+      "s": 32.14,
+      "e": 32.4
+    },
+    {
+      "word": "to",
+      "s": 32.4,
+      "e": 32.86
+    },
+    {
+      "word": "phones",
+      "s": 32.86,
+      "e": 33.14
+    },
+    {
+      "word": "to",
+      "s": 33.14,
+      "e": 33.48
+    },
+    {
+      "word": "EVs",
+      "s": 33.48,
+      "e": 33.7
+    },
+    {
+      "word": "to",
+      "s": 33.7,
+      "e": 34.24
+    },
+    {
+      "word": "my",
+      "s": 34.24,
+      "e": 34.52
+    },
+    {
+      "word": "baseless",
+      "s": 34.52,
+      "e": 35.7
+    },
+    {
+      "word": "personal",
+      "s": 35.7,
+      "e": 36.38
+    },
+    {
+      "word": "opinions,",
+      "s": 36.38,
+      "e": 36.76
+    },
+    {
+      "word": "I",
+      "s": 37.0,
+      "e": 37.06
+    },
+    {
+      "word": "gotta",
+      "s": 37.06,
+      "e": 37.2
+    },
+    {
+      "word": "be",
+      "s": 37.2,
+      "e": 37.42
+    },
+    {
+      "word": "honest",
+      "s": 37.42,
+      "e": 37.58
+    },
+    {
+      "word": "about",
+      "s": 37.58,
+      "e": 37.84
+    },
+    {
+      "word": "what",
+      "s": 37.84,
+      "e": 37.96
+    },
+    {
+      "word": "this",
+      "s": 37.96,
+      "e": 38.08
+    },
+    {
+      "word": "channel",
+      "s": 38.08,
+      "e": 38.32
+    },
+    {
+      "word": "is.",
+      "s": 38.32,
+      "e": 38.52
+    },
+    {
+      "word": "I",
+      "s": 38.64,
+      "e": 38.69
+    },
+    {
+      "word": "can't",
+      "s": 38.64,
+      "e": 38.9
+    },
+    {
+      "word": "lie.",
+      "s": 38.9,
+      "e": 39.0
+    },
+    {
+      "word": "But",
+      "s": 39.14,
+      "e": 39.19
+    },
+    {
+      "word": "hey,",
+      "s": 39.18,
+      "e": 39.36
+    },
+    {
+      "word": "if",
+      "s": 39.54,
+      "e": 39.68
+    },
+    {
+      "word": "you",
+      "s": 39.68,
+      "e": 39.76
+    },
+    {
+      "word": "wanna",
+      "s": 39.76,
+      "e": 39.9
+    },
+    {
+      "word": "come",
+      "s": 39.9,
+      "e": 40.1
+    },
+    {
+      "word": "along,",
+      "s": 40.1,
+      "e": 40.3
+    },
+    {
+      "word": "you",
+      "s": 40.68,
+      "e": 40.73
+    },
+    {
+      "word": "know",
+      "s": 40.72,
+      "e": 40.9
+    },
+    {
+      "word": "what",
+      "s": 40.9,
+      "e": 41.04
+    },
+    {
+      "word": "buttons",
+      "s": 41.04,
+      "e": 41.22
+    },
+    {
+      "word": "to",
+      "s": 41.22,
+      "e": 41.38
+    },
+    {
+      "word": "press.",
+      "s": 41.38,
+      "e": 41.52
+    }
+  ]
+}
